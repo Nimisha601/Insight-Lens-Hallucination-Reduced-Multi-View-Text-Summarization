@@ -1,4 +1,4 @@
-# Insight-Lens-Hallucination-Reduced-Multi-View-Text-Summarization
+# Insight-Lens:Hallucination Reduction in Multiview Text Summarization using RAG
 Reducing hallucinations in text summarization using RAG, BART, and multi-view summarization.
 
 Large Language Models (LLMs) often generate fluent but factually incorrect content (hallucination), which limits their reliability in domains where accuracy is critical. This project introduces Insight Lens, a two-stage pipeline designed to reduce hallucinations and provide multi-view summarization tailored to different audiences.
